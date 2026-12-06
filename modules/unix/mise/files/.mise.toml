@@ -6,10 +6,10 @@ java = "lts"
 ruby = "latest"
 rust = "stable"
 
-[hooks]
-enter = "mise i -q"
-
 [settings]
+# 셸 진입 시 설치하지 않는다. 누락된 도구는 한 줄 경고로만 알리고,
+# 실제 설치는 명령 실행 시 자동 설치(not_found_auto_install) 또는 `mise install` 로 한다.
+status.missing_tools = "always"
 experimental = true
 idiomatic_version_file_enable_tools = ["node", "bun", "python", "ruby", "java", "rust"]
 ruby.compile = false
