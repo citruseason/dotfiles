@@ -100,3 +100,9 @@
 
 [includeIf "gitdir:~/projects/company/"]
   path = ~/.gitconfig-company
+
+[includeIf "gitdir:~/Documents/projects/personal/"]
+  path = ~/.gitconfig-personal
+
+[includeIf "gitdir:~/Documents/projects/company/"]
+  path = ~/.gitconfig-company
